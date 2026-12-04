@@ -1,6 +1,6 @@
 {
-  "revision": 141,
-  "checkedAt": "2026-12-03T06:51:35.759Z",
+  "revision": 143,
+  "checkedAt": "2026-12-04T04:48:12.539Z",
   "source": "worldwide-registry",
   "country": "PL",
   "ephemeral": true,
@@ -18,7 +18,7 @@
       "kind": "demo",
       "status": "available",
       "embeddable": true,
-      "checkedAt": "2026-12-03T06:51:35.759Z",
+      "checkedAt": "2026-12-04T04:48:12.539Z",
       "credit": "© 2008 Blender Foundation / www.bigbuckbunny.org",
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
@@ -28,14 +28,10 @@
         "rightsStatus": "approved",
         "embedStatus": "allowed",
         "serverStatus": "available",
-        "checkedAt": "2026-12-03T06:51:35.759Z",
-        "nextCheckAt": "2026-12-03T06:56:35.759Z",
+        "checkedAt": "2026-12-04T04:48:12.539Z",
+        "nextCheckAt": "2026-12-04T04:53:12.539Z",
         "failureCount": 0,
         "history": [
-          {
-            "at": "2026-12-01T01:40:29.053Z",
-            "state": "APPROVED"
-          },
           {
             "at": "2026-12-01T21:56:54.384Z",
             "state": "APPROVED"
@@ -51,6 +47,10 @@
           {
             "at": "2026-12-03T06:51:35.759Z",
             "state": "APPROVED"
+          },
+          {
+            "at": "2026-12-04T04:48:12.539Z",
+            "state": "APPROVED"
           }
         ]
       },
@@ -62,7 +62,7 @@
         "PL"
       ],
       "ageRating": "all",
-      "lastCheckedAt": "2026-12-03T11:49:16.558Z",
+      "lastCheckedAt": "2026-12-04T07:26:41.292Z",
       "qaOnly": true,
       "qaLicenseBasis": "https://peach.blender.org/about/"
     },
@@ -76,7 +76,7 @@
       "kind": "demo",
       "status": "available",
       "embeddable": true,
-      "checkedAt": "2026-12-03T06:51:35.759Z",
+      "checkedAt": "2026-12-04T04:48:12.539Z",
       "credit": "© 2010 Blender Foundation / durian.blender.org",
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
@@ -86,14 +86,10 @@
         "rightsStatus": "approved",
         "embedStatus": "allowed",
         "serverStatus": "available",
-        "checkedAt": "2026-12-03T06:51:35.759Z",
-        "nextCheckAt": "2026-12-03T06:56:35.759Z",
+        "checkedAt": "2026-12-04T04:48:12.539Z",
+        "nextCheckAt": "2026-12-04T04:53:12.539Z",
         "failureCount": 0,
         "history": [
-          {
-            "at": "2026-12-01T01:40:29.053Z",
-            "state": "APPROVED"
-          },
           {
             "at": "2026-12-01T21:56:54.384Z",
             "state": "APPROVED"
@@ -109,6 +105,10 @@
           {
             "at": "2026-12-03T06:51:35.759Z",
             "state": "APPROVED"
+          },
+          {
+            "at": "2026-12-04T04:48:12.539Z",
+            "state": "APPROVED"
           }
         ]
       },
@@ -120,7 +120,7 @@
         "PL"
       ],
       "ageRating": "all",
-      "lastCheckedAt": "2026-12-03T11:49:16.558Z",
+      "lastCheckedAt": "2026-12-04T07:26:41.292Z",
       "qaOnly": true,
       "qaLicenseBasis": "https://durian.blender.org/sharing/"
     }
